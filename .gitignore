@@ -9,3 +9,6 @@ __pycache__/
 
 # secrets (the Gemini key is read from the GEMINI_API_KEY environment variable, never from a file)
 .env
+
+# LinkedIn post images and video (local only)
+linkedin/

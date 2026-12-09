@@ -1,0 +1,9 @@
+split,variant,days_called,of_days,coverage %,direction acc %,constant guess %
+validation,A: headlines only,28,33,85.0,50.0,55.0
+validation,B: + last 5 closes,32,33,97.0,46.9,55.0
+validation,"C2: B, unanimous only",28,33,85.0,53.6,55.0
+validation,"C: B, 3-vote majority",31,33,94.0,54.8,55.0
+test,A: headlines only,30,30,100.0,56.7,60.0
+test,B: + last 5 closes,30,30,100.0,60.0,60.0
+test,"C2: B, unanimous only",23,30,77.0,56.5,60.0
+test,"C: B, 3-vote majority",30,30,100.0,60.0,60.0

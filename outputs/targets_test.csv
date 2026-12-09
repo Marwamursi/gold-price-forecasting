@@ -1,0 +1,11 @@
+model,target,MAE (|move| %),corr,calm/big acc %,held the real price %,avg width USD,dir acc %,days
+Last day's |move| (naive),volatility,1.245,0.145,53.333,,,,
+20-day average |move|,volatility,0.878,0.29,63.333,,,,
+EWMA volatility (RiskMetrics),volatility,0.89,0.254,63.333,,,,
+ML Gradient Boosting (prices) [chosen],volatility,0.908,0.174,50.0,,,,
+ARIMA ranges,80% range,,,,73.333,170.267,,
+ARIMA ranges,95% range,,,,90.0,260.4,,
+ARIMA centre +- ML Gradient Boosting (prices),80% range,,,,63.333,119.915,,
+ARIMA centre +- ML Gradient Boosting (prices),95% range,,,,73.333,183.39,,
+Constant (training majority),weekly direction,,,,,,23.333,30.0
+ML price + news (0.50 x price) [chosen],weekly direction,,,,,,66.667,30.0

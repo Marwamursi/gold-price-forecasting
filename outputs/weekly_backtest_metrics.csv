@@ -1,0 +1,6 @@
+model,acc all days %,days,acc independent weeks %,weeks,weeks right,coin-flip chance of this or better
+ML price + news (chosen),50.279,179,50.0,36,18,0.566
+ML price part only,51.955,179,50.0,36,18,0.566
+ML news part only,45.81,179,44.444,36,16,0.797
+Training majority,54.749,179,58.333,36,21,0.203
+Momentum (last 5 days continue),39.665,179,41.667,36,15,0.879

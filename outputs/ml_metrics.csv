@@ -1,0 +1,10 @@
+,MAE,RMSE,MAPE %,Direction acc %
+Naive (tomorrow = today),57.51,73.18,1.5,
+Time series (ARIMA),57.9,73.61,1.51,40.0
+LLM only (API),58.59,72.8,1.51,56.67
+ARIMA + LLM (x confidence) (API),55.48,69.39,1.43,56.67
+ML price model,58.15,73.5,1.51,50.0
+ML news model,58.0,73.51,1.51,43.33
+ML price + news,58.04,73.46,1.51,43.33
+ARIMA + ML news (x confidence),58.21,73.83,1.51,46.67
+ARIMA + ML price + news (x confidence),58.13,73.81,1.51,43.33

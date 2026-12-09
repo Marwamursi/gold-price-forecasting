@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gold Forecast + LLM News Signals</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Gold Price Forecast <span>+ LLM news signals</span></h1>
+    <p id="subtitle"></p>
+  </header>
+
+  <main>
+    <section class="cards" id="cards"></section>
+
+    <section class="panel" id="future-panel" style="display:none">
+      <h2>Forecast for the coming trading days</h2>
+      <div id="future-note" class="fnote"></div>
+      <div class="table-wrap"><table id="future"></table></div>
+      <div class="chart-box" style="height:300px"><canvas id="fchart"></canvas></div>
+      <p class="hint">Shaded bands are the 80% (dark) and 95% (light) ranges. Gold is hard to predict, so the ranges matter more than the single number.</p>
+    </section>
+
+    <section class="panel">
+      <h2>Model comparison</h2>
+      <div class="table-wrap"><table id="metrics"></table></div>
+      <p class="hint">Best value in each column is highlighted. The naive model predicts "no change", so it has no direction accuracy.</p>
+    </section>
+
+    <section class="panel">
+      <h2>Next-day price on the test period</h2>
+      <div id="toggles" class="toggles"></div>
+      <div class="chart-box"><canvas id="chart"></canvas><div id="tip" class="tip"></div></div>
+    </section>
+
+    <section class="panel two-col">
+      <div>
+        <h2>Day by day</h2>
+        <p class="hint">Click a day to see the headlines the LLM read and what it said.</p>
+        <div class="table-wrap days"><table id="days"></table></div>
+      </div>
+      <div id="detail" class="detail"></div>
+    </section>
+
+    <section class="panel">
+      <h2>How it works</h2>
+      <ol class="how">
+        <li><b>Data:</b> daily gold closing prices (yfinance) and gold news headlines (Google News RSS).</li>
+        <li><b>Time-series model:</b> ARIMA(1,1,1), refit every day using only past prices, forecasts the next trading day.</li>
+        <li><b>LLM (Gemini):</b> reads that day's headlines and returns direction, size of move, confidence and a reason.</li>
+        <li><b>Combination:</b> ARIMA forecast adjusted by the LLM's signal (optionally multiplied by its confidence).</li>
+        <li><b>Local ML models (no API):</b> a price model (Ridge / Random Forest / Logistic Regression / Gradient Boosting on past returns, momentum, moving averages, volatility and RSI, trained on 3+ years of prices) and a news model (TF-IDF + Logistic Regression trained on a year of past headlines labelled with the next day's move), plus their average. The versions are chosen on a validation period before the test days; all refit every day on past data only.</li>
+      </ol>
+      <h2>Limitations</h2>
+      <ul class="how" id="limits"></ul>
+    </section>
+  </main>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

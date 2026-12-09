@@ -1,0 +1,6 @@
+{
+ "volatility_model": "ML Gradient Boosting (prices)",
+ "weekly_model": "ML price + news (0.50 x price)",
+ "weekly_price_model": "ML price: Gradient Boosting",
+ "weekly_news_model": "ML news: C=1.0"
+}

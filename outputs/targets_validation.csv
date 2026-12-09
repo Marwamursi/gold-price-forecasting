@@ -1,0 +1,18 @@
+model,target,val MAE (|move| %),val corr,val calm/big acc %,val dir acc %
+Last day's |move| (naive),volatility,1.071,-0.174,43.333,
+20-day average |move|,volatility,0.703,-0.011,41.667,
+EWMA volatility (RiskMetrics),volatility,0.735,-0.136,40.0,
+ML Ridge (prices),volatility,0.727,-0.018,41.667,
+ML Random Forest (prices),volatility,0.735,-0.161,41.667,
+ML Gradient Boosting (prices),volatility,0.689,-0.142,56.667,
+ML Random Forest (prices + news count),volatility,0.795,-0.247,38.333,
+Constant (training majority),weekly direction,,,,48.333
+ML price: Logistic Regression,weekly direction,,,,36.667
+ML price: Gradient Boosting,weekly direction,,,,53.333
+ML price: Ridge,weekly direction,,,,31.667
+ML price: Random Forest,weekly direction,,,,51.667
+ML news: C=0.3,weekly direction,,,,48.333
+ML news: C=1.0,weekly direction,,,,50.0
+ML price + news (0.25 x price),weekly direction,,,,46.667
+ML price + news (0.50 x price),weekly direction,,,,55.0
+ML price + news (0.75 x price),weekly direction,,,,53.333

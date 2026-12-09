@@ -1,0 +1,14 @@
+model,val_dir_acc %,val_days_with_signal
+price: Ridge,46.67,60.0
+price: Random Forest,48.33,60.0
+price: Logistic Regression,43.33,60.0
+price: Gradient Boosting,48.33,60.0
+"news: 6 headlines/day, C=0.3",51.67,60.0
+"news: 6 headlines/day, C=1.0",53.33,60.0
+"news: 6 headlines/day, C=3.0",51.67,60.0
+"news: all headlines/day, C=0.3",56.67,60.0
+"news: all headlines/day, C=1.0",56.67,60.0
+"news: all headlines/day, C=3.0",55.0,60.0
+combo: 0.25 x price + 0.75 x news,55.0,60.0
+combo: 0.50 x price + 0.50 x news,48.33,60.0
+combo: 0.75 x price + 0.25 x news,48.33,60.0

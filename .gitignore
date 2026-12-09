@@ -1,0 +1,11 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# local tool settings
+.claude/
+
+# secrets (the Gemini key is read from the GEMINI_API_KEY environment variable, never from a file)
+.env

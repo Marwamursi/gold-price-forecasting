@@ -1,0 +1,8 @@
+pandas
+numpy
+matplotlib
+scikit-learn
+statsmodels
+yfinance
+requests
+google-genai    # only for the LLM steps (03, 05, 09)

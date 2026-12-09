@@ -1,0 +1,6 @@
+,MAE,RMSE,MAPE %,Direction acc %
+Naive (tomorrow = today),57.51,73.18,1.5,
+Time series (ARIMA),57.9,73.61,1.51,40.0
+LLM only,58.59,72.8,1.51,56.67
+ARIMA + LLM,57.51,71.27,1.48,56.67
+ARIMA + LLM (x confidence),55.48,69.39,1.43,56.67

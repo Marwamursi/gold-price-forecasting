@@ -1,0 +1,31 @@
+date,direction,magnitude_pct,confidence,reason,model
+2026-10-15,up,0.65,0.72,Falling Treasury yields and a weaker US dollar combined with soft regional manufacturing data provide bullish momentum for gold.,gemini-flash-latest
+2026-10-16,up,0.65,0.85,Weakening US Dollar and falling Treasury yields are driving bullish momentum for gold.,gemini-3.5-flash
+2026-10-19,down,0.35,0.55,Hotter inflation data and overhead technical resistance are exerting modest downward pressure on gold prices.,gemini-flash-latest
+2026-10-20,down,0.8,0.75,Bearish technical momentum and pressure from rising oil prices outweigh long-term central bank demand forecasts.,gemini-3.1-flash-lite
+2026-10-21,down,1.2,0.85,"Persistent bearish sentiment, technical breakdowns below key support levels, and inflation-driven selling pressure suggest continued downward momentum.",gemini-3.1-flash-lite
+2026-10-22,down,1.5,0.85,"Persistent selling pressure, negative technical sentiment, and rising energy costs are driving investors away from gold as a haven asset.",gemini-3.1-flash-lite
+2026-10-23,down,1.8,0.85,Rising oil prices and hawkish Fed rate hike expectations are driving a broad sell-off in gold as investors pivot away from the metal.,gemini-3.1-flash-lite
+2026-10-26,down,1.2,0.75,"Market sentiment remains bearish due to technical support tests at $4,000 and looming uncertainty ahead of the upcoming Federal Reserve meeting.",gemini-3.1-flash-lite
+2026-10-27,down,0.8,0.75,The Fed's decision to hold rates steady combined with a strong dollar and rising yields creates persistent downward pressure on gold prices.,gemini-3.1-flash-lite
+2026-10-28,down,0.8,0.85,"The Federal Reserve's decision to hold rates steady, combined with a shift in rate outlook, reduces the appeal of non-yielding gold.",gemini-3.1-flash-lite
+2026-10-29,down,1.2,0.85,Persistent downward momentum and negative sentiment surrounding the recent breach of key support levels suggest continued selling pressure.,gemini-3.1-flash-lite
+2026-10-30,down,1.2,0.85,"Persistent bearish sentiment, technical breakdowns, and broader market volatility are exerting significant downward pressure on gold prices.",gemini-3.1-flash-lite
+2026-11-02,down,1.8,0.85,"Negative market sentiment, technical breakdown below key support levels, and bearish analyst outlooks suggest continued downward pressure.",gemini-3.1-flash-lite
+2026-11-03,up,0.8,0.65,The weakening dollar and uncertainty surrounding U.S. midterm election results are providing short-term support for gold prices.,gemini-3.1-flash-lite
+2026-11-04,up,0.8,0.75,Positive momentum from midterm election results and weakening dollar/yields support continued bullish sentiment for gold.,gemini-3.1-flash-lite
+2026-11-05,up,0.8,0.75,Increased physical demand from India and positive long-term price forecasts are likely to support a rebound from current support levels.,gemini-3.1-flash-lite
+2026-11-06,down,0.8,0.85,Negative sentiment from Goldman Sachs' forecast cuts and hawkish Fed expectations are likely to pressure gold prices ahead of US NFP data.,gemini-3.1-flash-lite
+2026-11-09,up,0.8,0.75,Positive momentum from recent gains and resilience against CPI data suggest continued bullish sentiment despite hawkish Fed outlooks.,gemini-3.1-flash-lite
+2026-11-10,up,1.2,0.65,"Despite recent inflation-driven selling, the technical support at $4,000 and bullish reversal signals suggest a corrective rebound.",gemini-3.1-flash-lite
+2026-11-11,down,1.5,0.85,Persistent inflation concerns and hawkish Federal Reserve sentiment continue to exert downward pressure on gold prices by driving up Treasury yields.,gemini-3.1-flash-lite
+2026-11-12,down,1.2,0.85,Persistent bearish momentum and a significant downward trend suggest continued selling pressure as the market tests critical support levels.,gemini-3.1-flash-lite
+2026-11-13,down,1.2,0.85,Persistent bearish momentum and negative sentiment from major institutional target cuts suggest further downward pressure as the metal tests critical support levels.,gemini-3.1-flash-lite
+2026-11-16,down,1.2,0.85,"Persistent dollar strength, rising Fed rate hike expectations, and significant ETF outflows continue to exert downward pressure on gold prices.",gemini-3.1-flash-lite
+2026-11-17,down,1.2,0.85,Strong bearish momentum driven by hawkish Fed rhetoric and a strengthening dollar continues to outweigh long-term bullish forecasts.,gemini-3.1-flash-lite
+2026-11-18,down,1.2,0.85,Persistent hawkish Fed rhetoric and rising yields continue to exert strong downward pressure on gold prices.,gemini-3.1-flash-lite
+2026-11-19,down,1.2,0.85,"Persistent bearish sentiment, a strengthening dollar, and concerns over Federal Reserve tightening continue to exert downward pressure on gold prices.",gemini-3.1-flash-lite
+2026-11-20,down,1.2,0.85,Strong bearish momentum driven by rising interest rate expectations and a broader market sell-off continues to weigh on investor sentiment.,gemini-3.1-flash-lite
+2026-11-23,down,1.2,0.85,"Persistent bearish sentiment, technical breakdown of the multi-year uptrend, and ongoing fears of Federal Reserve rate hikes continue to exert downward pressure.",gemini-3.1-flash-lite
+2026-11-24,down,0.8,0.75,Persistent US inflation data and negative technical sentiment from the AI-driven selloff suggest continued downward pressure on gold prices.,gemini-3.1-flash-lite
+2026-11-25,down,0.85,0.8,Strong labor market data and hawkish Fed rate-hike expectations are exerting downward pressure on gold prices.,gemini-3.1-flash-lite

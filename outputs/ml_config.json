@@ -1,0 +1,8 @@
+{
+ "price_model": "Random Forest",
+ "news_cap": null,
+ "news_C": 0.3,
+ "combo_price_weight": 0.25,
+ "best_overall": "ML news model",
+ "val_days": 60
+}
